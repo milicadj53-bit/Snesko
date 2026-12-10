@@ -1,0 +1,1018 @@
+<!DOCTYPE html>
+<html lang="sr-Latn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sneško Frigo Servis | Klima uređaji, toplotne pumpe, rashladne komore – Užice</title>
+<meta name="description" content="Sneško Frigo Servis – ugradnja, održavanje i popravka klima uređaja, toplotnih pumpi, rashladnih komora i ventilacija. Orlovac 8/a, Užice. Tel: 063 626 525.">
+<meta name="theme-color" content="#0B1B5E">
+<link rel="icon" href="assets/snesko-logo-sm.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ice:#F1F6FC; --ice2:#E3EEFA; --snow:#fff;
+  --navy:#0B1B5E; --ink:#06103A; --blue:#1673D9; --sky:#5BB2FF;
+  --red:#E3262E; --orange:#FF800F; --gold:#F6A623; --green:#1FB45A;
+  --text:#22305F; --muted:#5D6A92;
+  --r:22px; --shadow:0 18px 50px -18px rgba(11,27,94,.35);
+  --display:'Anton', Impact, 'Arial Narrow', sans-serif;
+  --body:'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;overflow-x:clip}
+body{font-family:var(--body);color:var(--text);background:var(--ice);line-height:1.6;overflow-x:clip;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer;border:0;background:none;color:inherit}
+.wrap{width:min(1200px,100% - 40px);margin-inline:auto}
+.display{font-family:var(--display);font-weight:400;text-transform:uppercase;letter-spacing:.01em;line-height:.92}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-weight:800;font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;color:var(--blue)}
+.eyebrow svg{width:16px;height:16px}
+h2.title{font-family:var(--display);font-weight:400;text-transform:uppercase;color:var(--navy);font-size:clamp(2.6rem,11vw,5.2rem);line-height:.95;margin:.35em 0 .45em}
+h2.title em{font-style:normal;color:var(--red)}
+.lead{font-size:1.06rem;color:var(--muted)}
+section{position:relative}
+.pad{padding:84px 0}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:17px 26px;border-radius:999px;font-weight:800;font-size:1rem;letter-spacing:.01em;transition:transform .25s cubic-bezier(.2,.8,.2,1),box-shadow .25s,background .25s;position:relative;overflow:hidden;white-space:nowrap}
+.btn svg{width:20px;height:20px;flex:none}
+.btn-call{background:var(--red);color:#fff;box-shadow:0 14px 30px -10px rgba(227,38,46,.7)}
+.btn-call::after{content:"";position:absolute;inset:0;background:linear-gradient(110deg,transparent 30%,rgba(255,255,255,.45) 50%,transparent 70%);transform:translateX(-120%);animation:shine 3.2s ease-in-out infinite}
+@keyframes shine{0%,55%{transform:translateX(-120%)}85%,100%{transform:translateX(120%)}}
+.btn-ghost{background:#fff;color:var(--navy);box-shadow:inset 0 0 0 2px var(--navy)}
+.btn-light{background:#fff;color:var(--navy)}
+.btn:hover{transform:translateY(-3px)}
+.btn:active{transform:scale(.97)}
+.btn-call .ring{animation:ring 2.4s ease-in-out infinite;transform-origin:50% 50%}
+@keyframes ring{0%,70%,100%{transform:rotate(0)}74%{transform:rotate(-16deg)}78%{transform:rotate(14deg)}82%{transform:rotate(-10deg)}86%{transform:rotate(8deg)}90%{transform:rotate(0)}}
+
+/* header */
+.hdr{position:fixed;top:0;left:0;right:0;z-index:50;transition:background .3s,box-shadow .3s,transform .35s}
+.hdr.solid{background:rgba(241,246,252,.86);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);box-shadow:0 6px 24px -14px rgba(11,27,94,.35)}
+.hdr .wrap{display:flex;align-items:center;justify-content:space-between;height:70px}
+.brand{display:flex;align-items:center;gap:10px}
+.brand img{width:46px;height:auto;filter:drop-shadow(0 4px 8px rgba(11,27,94,.2));transition:transform .5s}
+.brand:hover img{transform:rotate(-12deg) scale(1.06)}
+.brand b{font-family:var(--display);font-weight:400;font-size:1.65rem;color:var(--navy);letter-spacing:.02em;line-height:1}
+.brand small{display:block;font-size:.68rem;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--red);line-height:1.2;margin-top:2px}
+.nav{display:none}
+.burger{width:48px;height:48px;border-radius:50%;background:var(--navy);display:grid;place-items:center;box-shadow:0 10px 24px -10px rgba(11,27,94,.7)}
+.burger span{display:block;width:20px;height:2.5px;background:#fff;border-radius:2px;position:relative}
+.burger span::before,.burger span::after{content:"";position:absolute;left:0;width:20px;height:2.5px;background:#fff;border-radius:2px;transition:.3s}
+.burger span::before{top:-7px}.burger span::after{top:7px;width:13px}
+.hdr-call{display:none}
+
+/* mobile menu */
+.mmenu{position:fixed;inset:0;z-index:60;background:var(--navy);color:#fff;display:flex;flex-direction:column;padding:22px 24px calc(28px + env(safe-area-inset-bottom));clip-path:circle(0 at calc(100% - 44px) 35px);transition:clip-path .65s cubic-bezier(.7,0,.2,1);overflow:hidden}
+.mmenu.open{clip-path:circle(150% at calc(100% - 44px) 35px)}
+.mmenu canvas{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;opacity:.8}
+.mmenu .top{display:flex;justify-content:space-between;align-items:center;position:relative}
+.mmenu .top .brand b{color:#fff}
+.mclose{width:48px;height:48px;border-radius:50%;background:#fff;color:var(--navy);display:grid;place-items:center}
+.mclose svg{width:22px;height:22px}
+.mmenu nav{margin:auto 0;position:relative;display:flex;flex-direction:column;gap:4px}
+.mmenu nav a{font-family:var(--display);font-size:clamp(2.8rem,14vw,4.4rem);text-transform:uppercase;line-height:1.08;display:flex;align-items:center;gap:14px;opacity:0;transform:translateY(30px);transition:opacity .4s,transform .5s cubic-bezier(.2,.8,.2,1),color .2s}
+.mmenu nav a i{font-style:normal;font-family:var(--body);font-size:.8rem;font-weight:800;color:var(--sky);letter-spacing:.1em}
+.mmenu nav a.active{color:var(--gold)}
+.mmenu.open nav a{opacity:1;transform:none}
+.mmenu.open nav a:nth-child(1){transition-delay:.18s}.mmenu.open nav a:nth-child(2){transition-delay:.24s}.mmenu.open nav a:nth-child(3){transition-delay:.3s}.mmenu.open nav a:nth-child(4){transition-delay:.36s}.mmenu.open nav a:nth-child(5){transition-delay:.42s}
+.mmenu .mfoot{position:relative;display:grid;gap:12px}
+.mmenu .mfoot .btn{width:100%}
+.mmenu .mfoot p{text-align:center;font-size:.9rem;opacity:.75}
+
+/* hero */
+.hero{min-height:100svh;padding:96px 0 46px;background:radial-gradient(120% 70% at 50% 42%,#fff 0,var(--ice) 55%,var(--ice2) 100%);overflow:hidden;display:flex;align-items:center}
+.hero canvas.snow{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:1}
+.hero .wrap{position:relative;z-index:2;text-align:center}
+.chip{display:inline-flex;align-items:center;gap:8px;background:#fff;border-radius:999px;padding:8px 16px 8px 10px;font-weight:700;font-size:.86rem;color:var(--navy);box-shadow:0 8px 22px -12px rgba(11,27,94,.45)}
+.chip .dot{width:24px;height:24px;border-radius:50%;background:var(--blue);display:grid;place-items:center;color:#fff}
+.chip .dot svg{width:14px;height:14px;animation:spin 8s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.hero-row{display:flex;flex-direction:column;align-items:center;margin:14px 0 6px}
+.hw{font-family:var(--display);text-transform:uppercase;font-size:clamp(4.2rem,19.5vw,9rem);line-height:.86;color:var(--navy);position:relative;z-index:1;display:block;white-space:nowrap}
+.hw.r{color:var(--red)}
+.hw .ch{display:inline-block;opacity:0;transform:translateY(60%) rotate(8deg);animation:chIn .8s cubic-bezier(.2,.9,.25,1.2) forwards}
+@keyframes chIn{to{opacity:1;transform:none}}
+.mascot{position:relative;width:min(68vw,340px);aspect-ratio:1;margin:-1vw 0 1vw;z-index:2;display:grid;place-items:center;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.mascot .halo{position:absolute;inset:6%;border-radius:50%;background:radial-gradient(circle,#fff 0,rgba(255,255,255,.85) 45%,rgba(91,178,255,.18) 70%,transparent 72%)}
+.mascot .orbit{position:absolute;inset:-4%;animation:spin 26s linear infinite}
+.mascot .orbit svg{width:100%;height:100%}
+.mascot img{position:relative;width:82%;filter:drop-shadow(0 22px 26px rgba(11,27,94,.28));animation:bob 4.2s ease-in-out infinite;transform-origin:50% 90%}
+.mascot.wiggle img{animation:wig .7s ease-in-out}
+@keyframes bob{0%,100%{transform:translateY(0) rotate(-2deg)}50%{transform:translateY(-12px) rotate(2deg)}}
+@keyframes wig{0%{transform:rotate(0) scale(1)}25%{transform:rotate(-10deg) scale(1.06)}50%{transform:rotate(9deg) scale(1.08)}75%{transform:rotate(-5deg) scale(1.03)}100%{transform:rotate(0) scale(1)}}
+.mascot .tap{position:absolute;bottom:2%;right:4%;background:var(--gold);color:var(--ink);font-weight:800;font-size:.7rem;padding:5px 10px;border-radius:999px;transform:rotate(-8deg);box-shadow:0 6px 14px -6px rgba(0,0,0,.4);animation:pop 2.6s ease-in-out infinite}
+@keyframes pop{0%,100%{transform:rotate(-8deg) scale(1)}50%{transform:rotate(-4deg) scale(1.08)}}
+.hero-sub{font-size:1.12rem;font-weight:700;color:var(--navy);margin:14px auto 0;max-width:30ch}
+.hero-sub span{color:var(--blue)}
+.rating{display:flex;align-items:center;justify-content:center;gap:10px;margin:16px 0 22px;font-weight:700;color:var(--navy)}
+.stars{position:relative;display:inline-block;font-size:1.2rem;letter-spacing:2px;line-height:1;color:#D4DCEC}
+.stars::before{content:"★★★★★"}
+.stars i{position:absolute;inset:0;overflow:hidden;white-space:nowrap;color:var(--gold);font-style:normal}
+.stars i::before{content:"★★★★★"}
+.rating b{font-size:1.15rem}
+.rating small{font-weight:600;color:var(--muted)}
+.gmark{width:20px;height:20px}
+.cta-row{display:grid;gap:12px}
+.hero .cta-row{margin-top:22px}
+.hero .fade{opacity:0;transform:translateY(18px);animation:fadeUp .8s cubic-bezier(.2,.8,.2,1) forwards}
+@keyframes fadeUp{to{opacity:1;transform:none}}
+.scrollhint{display:none}
+
+/* marquee */
+.marquee{background:var(--navy);color:#fff;overflow:hidden;padding:18px 0;position:relative;z-index:3;transform:rotate(-2deg);margin:-14px -10px 0;box-shadow:0 18px 40px -20px rgba(11,27,94,.6)}
+.marquee .track{display:flex;width:max-content;animation:mq 26s linear infinite}
+.marquee span{font-family:var(--display);font-size:1.9rem;text-transform:uppercase;display:flex;align-items:center;gap:26px;padding-right:26px;white-space:nowrap}
+.marquee span svg{width:24px;height:24px;color:var(--sky)}
+@keyframes mq{to{transform:translateX(-50%)}}
+.marquee.alt{background:var(--red);transform:rotate(1.5deg);margin-top:-8px}
+.marquee.alt .track{animation-direction:reverse;animation-duration:32s}
+.marquee.alt span svg{color:#fff}
+
+/* intro */
+.intro .grid{display:grid;gap:34px;align-items:center}
+.photo-stack{position:relative;padding:0 6% 14% 0}
+.photo-stack .p1{border-radius:var(--r);overflow:hidden;box-shadow:var(--shadow);transform:rotate(-2.5deg)}
+.photo-stack .p1 img{width:100%;aspect-ratio:4/3.1;object-fit:cover}
+.photo-stack .p2{position:absolute;right:0;bottom:0;width:48%;border-radius:18px;overflow:hidden;border:5px solid #fff;box-shadow:var(--shadow);transform:rotate(5deg)}
+.photo-stack .p2 img{aspect-ratio:3/4;object-fit:cover;width:100%}
+.photo-stack .badge{position:absolute;left:-6px;bottom:4%;background:#fff;border-radius:18px;padding:12px 16px;box-shadow:var(--shadow);display:flex;align-items:center;gap:10px;font-weight:800;color:var(--navy);line-height:1.15;font-size:.9rem;animation:bob2 5s ease-in-out infinite}
+.photo-stack .badge b{font-family:var(--display);font-weight:400;font-size:2.2rem;color:var(--red)}
+@keyframes bob2{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+.ticks{display:grid;gap:10px;margin:22px 0 26px}
+.ticks li{list-style:none;display:flex;gap:12px;align-items:center;font-weight:700;color:var(--navy);background:#fff;border-radius:16px;padding:13px 16px;box-shadow:0 10px 26px -18px rgba(11,27,94,.5)}
+.ticks li span{width:32px;height:32px;border-radius:50%;background:var(--ice2);color:var(--blue);display:grid;place-items:center;flex:none}
+.ticks li span svg{width:16px;height:16px}
+
+/* services cards */
+.svc-grid{display:grid;gap:16px;margin-top:8px}
+.svc{position:relative;border-radius:var(--r);overflow:hidden;min-height:230px;display:flex;align-items:flex-end;color:#fff;isolation:isolate;box-shadow:var(--shadow)}
+.svc img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;transition:transform 1.2s cubic-bezier(.2,.8,.2,1)}
+.svc::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(6,16,58,0) 25%,rgba(6,16,58,.88) 100%)}
+.svc:hover img{transform:scale(1.07)}
+.svc .in{padding:22px;width:100%;display:flex;justify-content:space-between;align-items:flex-end;gap:12px}
+.svc .num{font-weight:800;font-size:.75rem;letter-spacing:.16em;color:var(--sky)}
+.svc h3{font-family:var(--display);font-weight:400;font-size:2.2rem;text-transform:uppercase;line-height:1}
+.svc .go{width:46px;height:46px;border-radius:50%;background:#fff;color:var(--navy);display:grid;place-items:center;flex:none;transition:transform .3s}
+.svc .go svg{width:20px;height:20px}
+.svc:hover .go{transform:rotate(-45deg)}
+
+/* heat pump statement */
+.statement{background:var(--snow);overflow:hidden}
+.statement .grid{display:grid;gap:30px;align-items:center}
+.statement blockquote{font-family:var(--display);text-transform:uppercase;font-size:clamp(2.3rem,10vw,4.4rem);line-height:.98;color:var(--navy)}
+.statement blockquote em{font-style:normal;color:var(--blue)}
+.statement blockquote strong{font-weight:400;color:var(--red)}
+.arch{position:relative;border-radius:200px 200px var(--r) var(--r);overflow:hidden;box-shadow:var(--shadow);max-width:440px;margin-inline:auto}
+.arch img{width:100%;aspect-ratio:3/3.6;object-fit:cover}
+.arch .tag{position:absolute;left:16px;bottom:16px;background:var(--gold);color:var(--ink);font-weight:800;padding:8px 14px;border-radius:999px;font-size:.85rem}
+.big-flake{position:absolute;right:-60px;top:-60px;width:260px;height:260px;color:var(--ice2);animation:spin 40s linear infinite;pointer-events:none}
+
+/* stats */
+.stats{background:var(--navy);color:#fff;overflow:hidden}
+.stats canvas{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.stats .grid{position:relative;display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.stat{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:var(--r);padding:20px 14px;backdrop-filter:blur(4px)}
+.stat b{display:block;font-family:var(--display);font-weight:400;font-size:clamp(3rem,15vw,6rem);line-height:1;color:#fff;margin-bottom:8px;white-space:nowrap}
+.stats .grid .stat:first-child b{font-size:clamp(4.4rem,24vw,8rem)}
+.stats .grid .stat:first-child{grid-column:1/-1}
+.stat b sup{font-size:.45em;color:var(--gold);vertical-align:top;margin-left:2px}
+.stat>span{display:block;font-weight:700;font-size:.92rem;color:#BFD3FF;line-height:1.35}
+.stats .head{position:relative;margin-bottom:26px}
+.stats .head h2{color:#fff}
+.stats .head .eyebrow{color:var(--sky)}
+
+/* why */
+.why-grid{display:grid;gap:14px}
+.why{background:#fff;border-radius:var(--r);padding:24px;box-shadow:0 14px 34px -22px rgba(11,27,94,.55);display:flex;gap:16px;align-items:flex-start;transition:transform .3s}
+.why:hover{transform:translateY(-4px)}
+.why .ic{width:54px;height:54px;border-radius:16px;display:grid;place-items:center;flex:none;color:#fff}
+.why .ic svg{width:26px;height:26px}
+.why h3{font-size:1.08rem;font-weight:800;color:var(--navy);line-height:1.3}
+.why:nth-child(1) .ic{background:var(--blue)}.why:nth-child(2) .ic{background:var(--red)}.why:nth-child(3) .ic{background:var(--gold)}.why:nth-child(4) .ic{background:var(--navy)}
+
+/* works scroller */
+.works-scroll{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:8px 20px 22px;margin:0 -20px;scrollbar-width:none}
+.works-scroll::-webkit-scrollbar{display:none}
+.works-scroll figure{flex:0 0 72%;scroll-snap-align:center;border-radius:var(--r);overflow:hidden;position:relative;box-shadow:var(--shadow);background:#dfe7f3}
+.works-scroll figure img{width:100%;aspect-ratio:3/4;object-fit:cover}
+.works-scroll figcaption{position:absolute;left:12px;bottom:12px;background:#fff;color:var(--navy);font-weight:800;font-size:.8rem;padding:6px 12px;border-radius:999px}
+.swipe{display:flex;align-items:center;gap:8px;font-weight:700;font-size:.85rem;color:var(--muted)}
+.swipe svg{width:18px;animation:nudge 1.6s ease-in-out infinite}
+@keyframes nudge{50%{transform:translateX(6px)}}
+
+/* page heads */
+.phead{padding:120px 0 40px;background:radial-gradient(110% 80% at 80% 0,#fff 0,var(--ice) 60%);overflow:hidden}
+.phead canvas{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.phead .wrap{position:relative;display:grid;gap:20px;align-items:center}
+.phead h1{font-family:var(--display);font-weight:400;text-transform:uppercase;color:var(--navy);font-size:clamp(3rem,13.6vw,8rem);line-height:.9;overflow-wrap:anywhere}
+.phead h1 em{font-style:normal;color:var(--red)}
+.phead .pm{position:absolute;right:0;top:-52px;width:78px;animation:bob 4.2s ease-in-out infinite}
+.crumbs{font-size:.85rem;font-weight:700;color:var(--muted)}
+.crumbs a{color:var(--blue)}
+
+/* service detail */
+.sd{display:grid;gap:26px;align-items:center;padding:30px 0}
+.sd .ph{border-radius:var(--r);overflow:hidden;box-shadow:var(--shadow);position:relative}
+.sd .ph img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.sd .ph .n{position:absolute;top:14px;left:14px;font-family:var(--display);font-size:2.4rem;color:#fff;text-shadow:0 4px 16px rgba(0,0,0,.4);line-height:1}
+.sd h3{font-family:var(--display);font-weight:400;text-transform:uppercase;font-size:clamp(2.4rem,11vw,4rem);color:var(--navy);line-height:.95;margin-bottom:12px}
+.sd p{color:var(--muted);font-size:1.05rem}
+.pills{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 20px}
+.pills span{background:#fff;border-radius:999px;padding:8px 14px;font-weight:700;font-size:.85rem;color:var(--navy);box-shadow:0 6px 16px -12px rgba(11,27,94,.6)}
+
+/* gallery */
+.filters{display:flex;gap:8px;overflow-x:auto;padding:4px 20px 14px;margin:0 -20px;scrollbar-width:none}
+.filters::-webkit-scrollbar{display:none}
+.filters button{flex:none;padding:11px 18px;border-radius:999px;background:#fff;font-weight:800;font-size:.9rem;color:var(--navy);box-shadow:0 6px 16px -12px rgba(11,27,94,.6);transition:.25s}
+.filters button.on{background:var(--navy);color:#fff}
+.gal{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.gal a{border-radius:16px;overflow:hidden;position:relative;display:block;background:#dfe7f3;transition:opacity .35s,transform .35s}
+.gal a img{width:100%;height:100%;aspect-ratio:3/4;object-fit:cover;transition:transform .8s}
+.gal a:hover img{transform:scale(1.06)}
+.gal a.hide{display:none}
+.gal a span{position:absolute;left:8px;bottom:8px;background:rgba(255,255,255,.95);color:var(--navy);font-size:.72rem;font-weight:800;padding:4px 10px;border-radius:999px}
+.lb{position:fixed;inset:0;z-index:80;background:rgba(6,16,58,.94);display:none;align-items:center;justify-content:center;padding:20px}
+.lb.open{display:flex;animation:fadeIn .3s}
+@keyframes fadeIn{from{opacity:0}}
+.lb img{max-height:82vh;max-width:100%;border-radius:16px;box-shadow:0 30px 80px rgba(0,0,0,.5)}
+.lb .x,.lb .nx,.lb .pv{position:absolute;width:50px;height:50px;border-radius:50%;background:#fff;color:var(--navy);display:grid;place-items:center}
+.lb .x{top:calc(16px + env(safe-area-inset-top));right:16px}
+.lb .nx{right:16px;bottom:24px}.lb .pv{left:16px;bottom:24px}
+.lb svg{width:22px;height:22px}
+
+/* about */
+.about-text{display:grid;gap:30px;align-items:center}
+.motto{font-family:var(--display);text-transform:uppercase;font-size:clamp(2.6rem,12vw,5rem);line-height:.95;color:var(--navy)}
+.motto span{display:block}
+.motto span:nth-child(2){color:var(--blue)}
+.motto span:nth-child(3){color:var(--red)}
+.ill{position:relative;max-width:420px;margin-inline:auto}
+.ill::before{content:"";position:absolute;inset:8% 4% 0;background:var(--ice2);border-radius:50%;z-index:-1}
+.ill img{animation:bob 5s ease-in-out infinite}
+
+/* reviews */
+.revs{display:grid;gap:34px;margin-top:10px}
+.rev{position:relative;isolation:isolate}
+.rev::before{content:"";position:absolute;inset:0;background:linear-gradient(135deg,var(--blue),var(--navy));border-radius:var(--r);transform:rotate(-4deg);z-index:-1}
+.rev .card{background:#fff;border-radius:var(--r);padding:26px 24px 22px;box-shadow:0 18px 40px -22px rgba(11,27,94,.5)}
+.rev .q{font-family:var(--display);font-size:4.4rem;line-height:.6;color:var(--red);height:30px}
+.rev p{color:var(--text);font-size:1.02rem;margin:8px 0 14px}
+.rev .who{display:flex;align-items:center;gap:12px;border-top:1px dashed #D6DEEE;padding-top:14px}
+.rev .av{width:42px;height:42px;border-radius:50%;background:var(--navy);color:#fff;font-weight:800;display:grid;place-items:center}
+.rev .who b{display:block;color:var(--navy);line-height:1.2}
+.rev .who .stars{font-size:.85rem}
+.rev .more{color:var(--blue);font-weight:800;font-size:.9rem;text-decoration:underline;text-underline-offset:3px}
+.modal{position:fixed;inset:0;z-index:85;background:rgba(6,16,58,.7);display:none;align-items:center;justify-content:center;padding:20px;backdrop-filter:blur(4px)}
+.modal.open{display:flex;animation:fadeIn .3s}
+.modal .box{background:#fff;border-radius:var(--r);padding:30px 24px 24px;max-width:520px;width:100%;position:relative;animation:popIn .4s cubic-bezier(.2,.9,.3,1.3)}
+@keyframes popIn{from{transform:scale(.85);opacity:0}}
+.modal .x{position:absolute;top:12px;right:12px;width:40px;height:40px;border-radius:50%;background:var(--ice);display:grid;place-items:center;color:var(--navy)}
+.modal .x svg{width:18px}
+
+/* tips */
+.tips{display:grid;gap:14px}
+.tip{background:#fff;border-radius:var(--r);box-shadow:0 14px 34px -22px rgba(11,27,94,.55);overflow:hidden}
+.tip summary{list-style:none;display:flex;align-items:center;gap:14px;padding:20px;cursor:pointer;font-weight:800;color:var(--navy);font-size:1.06rem;line-height:1.3}
+.tip summary::-webkit-details-marker{display:none}
+.tip summary .n{font-family:var(--display);font-weight:400;font-size:2rem;color:var(--red);width:44px;flex:none}
+.tip summary .pl{margin-left:auto;width:34px;height:34px;border-radius:50%;background:var(--ice);display:grid;place-items:center;flex:none;transition:transform .3s}
+.tip summary .pl svg{width:16px}
+.tip[open] summary .pl{transform:rotate(45deg);background:var(--navy);color:#fff}
+.tip .body{padding:0 20px 22px 78px;color:var(--muted)}
+.tip .body ul{margin:8px 0 0 18px}
+
+/* contact */
+.cgrid{display:grid;gap:22px}
+.cards{display:grid;gap:12px}
+.cc{display:flex;align-items:center;gap:14px;background:#fff;border-radius:18px;padding:16px;box-shadow:0 12px 30px -22px rgba(11,27,94,.6);transition:transform .25s}
+.cc:hover{transform:translateX(4px)}
+.cc .ic{width:50px;height:50px;border-radius:14px;display:grid;place-items:center;color:#fff;background:var(--blue);flex:none}
+.cc .ic svg{width:22px;height:22px}
+.cc small{display:block;font-weight:700;color:var(--muted);font-size:.78rem;letter-spacing:.08em;text-transform:uppercase}
+.cc b{color:var(--navy);font-size:1.05rem;word-break:break-word}
+.form{background:#fff;border-radius:var(--r);padding:24px 20px;box-shadow:var(--shadow)}
+.form h3{font-family:var(--display);font-weight:400;text-transform:uppercase;color:var(--navy);font-size:2.2rem;line-height:1;margin-bottom:16px}
+.field{position:relative;margin-bottom:12px}
+.field input,.field textarea{width:100%;font:inherit;font-size:16px;padding:22px 16px 9px;border-radius:14px;border:2px solid #E1E8F4;background:var(--ice);color:var(--navy);outline:none;transition:border .2s,background .2s}
+.field textarea{min-height:140px;resize:vertical}
+.field label{position:absolute;left:18px;top:16px;color:var(--muted);font-weight:600;pointer-events:none;transition:.2s;font-size:1rem}
+.field input:focus,.field textarea:focus{border-color:var(--blue);background:#fff}
+.field input:focus+label,.field input:not(:placeholder-shown)+label,.field textarea:focus+label,.field textarea:not(:placeholder-shown)+label{top:6px;font-size:.72rem;font-weight:800;color:var(--blue);letter-spacing:.04em}
+.form .btn{width:100%;margin-top:6px}
+.fmsg{display:none;text-align:center;padding:16px;border-radius:14px;font-weight:700;margin-top:12px}
+.fmsg.ok{display:block;background:#E5F7EC;color:#137a3d}
+.fmsg.err{display:block;background:#FDE8E9;color:var(--red)}
+.map{display:block;position:relative;border-radius:var(--r);overflow:hidden;box-shadow:var(--shadow);height:320px;background:var(--ice2);border:6px solid #fff}
+.mapimg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:saturate(.75) contrast(1.02);transition:transform 1.2s cubic-bezier(.2,.8,.2,1)}
+.map:hover .mapimg{transform:scale(1.06)}
+.mpin{position:absolute;left:50%;top:50%;transform:translate(-50%,-100%);display:grid;place-items:center}
+.mpin .pin{width:64px;height:64px;border-radius:50% 50% 50% 0;transform:rotate(-45deg);background:var(--red);display:grid;place-items:center;box-shadow:0 14px 26px -8px rgba(227,38,46,.7);border:3px solid #fff;animation:pinb 2.2s ease-in-out infinite}
+.mpin .pin img{width:44px;transform:rotate(45deg)}
+@keyframes pinb{0%,100%{translate:0 0}50%{translate:0 -8px}}
+.mpin .pulse{position:absolute;left:50%;bottom:-10px;width:22px;height:8px;margin-left:-11px;border-radius:50%;background:rgba(227,38,46,.45);animation:pulse 2.2s ease-out infinite}
+.mlabel{position:absolute;left:12px;right:12px;bottom:12px;background:#fff;border-radius:16px;padding:12px 16px;box-shadow:0 14px 34px -14px rgba(11,27,94,.5);line-height:1.3}
+.mlabel b{display:block;color:var(--navy);font-weight:800}
+.mlabel span{font-size:.88rem;color:var(--muted)}
+.mlabel i{display:block;font-style:normal;font-weight:800;font-size:.85rem;color:var(--blue);margin-top:4px}
+.osm{position:absolute;right:8px;top:8px;font-size:.62rem;background:rgba(255,255,255,.85);color:#555;padding:2px 6px;border-radius:6px}
+
+/* legal */
+.legal{max-width:820px}
+.legal h3{color:var(--navy);font-weight:800;font-size:1.2rem;margin:26px 0 8px}
+.legal p,.legal li{color:var(--muted)}
+.legal ul{margin-left:20px}
+
+/* footer */
+.foot{background:var(--ink);color:#fff;overflow:hidden;padding:80px 0 calc(30px + env(safe-area-inset-bottom));margin-top:40px}
+.foot canvas{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.foot .wrap{position:relative}
+.foot .call{text-align:center;position:relative}
+.foot .call .ftag{display:inline-block;background:var(--red);font-weight:800;font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;padding:8px 16px;border-radius:999px;transform:rotate(-3deg)}
+.foot .call h2{font-family:var(--display);font-weight:400;text-transform:uppercase;font-size:clamp(4rem,22vw,13rem);line-height:.85;margin:16px 0 4px;background:linear-gradient(180deg,#fff 30%,#9FC8FF 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.foot .fmascot{width:150px;margin:-10px auto 0;animation:bob 4s ease-in-out infinite;filter:drop-shadow(0 20px 30px rgba(0,0,0,.4));cursor:pointer}
+.foot .bignum{display:inline-flex;align-items:center;gap:12px;font-family:var(--display);font-size:clamp(2.4rem,11vw,5rem);color:var(--gold);line-height:1;margin:14px 0 22px;transition:transform .3s}
+.foot .bignum:hover{transform:scale(1.04)}
+.foot .bignum svg{width:.8em;height:.8em}
+.foot .call p.s{color:#B8C6F0;max-width:40ch;margin:0 auto 24px}
+.foot .call .btn{width:100%;max-width:420px}
+.fcols{display:grid;gap:28px;margin-top:64px;padding-top:40px;border-top:1px solid rgba(255,255,255,.12)}
+.fcols h4{font-family:var(--display);font-weight:400;text-transform:uppercase;font-size:1.5rem;color:#fff;margin-bottom:10px}
+.fcols p,.fcols a{color:#B8C6F0;font-size:.96rem}
+.fcols ul{list-style:none;display:grid;gap:6px}
+.fcols a:hover{color:#fff}
+.soc{display:flex;gap:10px;margin-top:12px}
+.soc a{width:46px;height:46px;border-radius:50%;background:rgba(255,255,255,.1);display:grid;place-items:center;color:#fff;transition:background .25s,transform .25s}
+.soc a:hover{background:var(--blue);transform:translateY(-3px)}
+.soc svg{width:20px;height:20px}
+.fbottom{display:flex;flex-direction:column;gap:8px;margin-top:40px;font-size:.84rem;color:#8193C9;text-align:center}
+.fbottom a{color:#8193C9;text-decoration:underline;text-underline-offset:3px}
+
+/* float call */
+.fcall{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom));z-index:45;width:62px;height:62px;border-radius:50%;background:var(--green);color:#fff;display:grid;place-items:center;box-shadow:0 14px 30px -8px rgba(31,180,90,.75)}
+.fcall svg{width:28px;height:28px;animation:ring 2.4s ease-in-out infinite}
+.fcall::before,.fcall::after{content:"";position:absolute;inset:0;border-radius:50%;border:2px solid var(--green);animation:pulse 2.2s ease-out infinite}
+.fcall::after{animation-delay:1.1s}
+@keyframes pulse{from{transform:scale(1);opacity:.8}to{transform:scale(1.8);opacity:0}}
+
+/* transition veil */
+.veil{position:fixed;inset:0;z-index:100;pointer-events:none;display:grid;place-items:center}
+.veil:not(.in):not(.out):not(.first){visibility:hidden}
+.veil .bg{position:absolute;inset:0;background:var(--navy);transform:translateY(100%)}
+.veil .bg2{position:absolute;inset:0;background:var(--blue);transform:translateY(100%)}
+.veil img{position:relative;width:150px;opacity:0;transform:scale(.4) rotate(-30deg)}
+.veil .vt{position:absolute;bottom:18%;left:0;right:0;text-align:center;font-family:var(--display);color:#fff;font-size:2rem;text-transform:uppercase;letter-spacing:.04em;opacity:0}
+.veil.in .bg2{transition:transform .45s cubic-bezier(.7,0,.3,1);transform:none}
+.veil.in .bg{transition:transform .45s .08s cubic-bezier(.7,0,.3,1);transform:none}
+.veil.in img{transition:all .5s .25s cubic-bezier(.2,.9,.3,1.4);opacity:1;transform:none}
+.veil.in .vt{transition:opacity .3s .35s;opacity:1}
+.veil.out .bg,.veil.out .bg2{transition:transform .5s cubic-bezier(.7,0,.3,1);transform:translateY(-100%)}
+.veil.out .bg2{transition-delay:.06s}
+.veil.out img{transition:all .3s;opacity:0;transform:scale(1.3)}
+.veil.out .vt{opacity:0}
+.veil.first .bg,.veil.first .bg2{transform:none}
+.veil.first img{opacity:1;transform:none;animation:wig 1s .1s}
+
+/* pages */
+.page{display:none}
+.page.on{display:block}
+
+/* reveal */
+.rv{opacity:0;transform:translateY(34px);transition:opacity .9s cubic-bezier(.2,.8,.2,1),transform .9s cubic-bezier(.2,.8,.2,1)}
+.rv.l{transform:translateX(-40px)}.rv.r{transform:translateX(40px)}.rv.z{transform:scale(.9)}
+.rv.in{opacity:1;transform:none}
+.d1{transition-delay:.08s!important}.d2{transition-delay:.16s!important}.d3{transition-delay:.24s!important}
+
+/* burst flakes */
+.burst{position:fixed;z-index:90;pointer-events:none;color:var(--sky);font-size:18px;line-height:1;will-change:transform,opacity}
+
+/* ============ DESKTOP ============ */
+@media (max-width:1023px){
+  .statement .big-flake{width:130px;height:130px;right:-46px;top:-46px;opacity:.7}
+  .statement .wrap{position:relative;z-index:1}
+}
+@media (min-width:760px){
+  .cta-row{display:flex;justify-content:center}
+  .svc-grid{grid-template-columns:1fr 1fr}
+  .why-grid{grid-template-columns:1fr 1fr}
+  .stats .grid{grid-template-columns:repeat(4,1fr)}
+  .stats .grid .stat:first-child{grid-column:auto}
+  .stats .grid .stat:first-child b{font-size:min(6.4vw,6.2rem)}
+  .stat>span{font-size:1.02rem}
+  .stat{padding:30px 26px}
+  .stat b{font-size:min(6.4vw,6.2rem)}
+  .gal{grid-template-columns:repeat(3,1fr)}
+  .revs{grid-template-columns:1fr 1fr;gap:40px}
+  .works-scroll figure{flex-basis:40%}
+  .fcols{grid-template-columns:1.4fr 1fr 1fr 1fr}
+  .fbottom{flex-direction:row;justify-content:space-between;text-align:left}
+  .foot .call .btn{width:auto}
+  .form{padding:34px}
+}
+@media (min-width:1024px){
+  .pad{padding:120px 0}
+  .nav{display:flex;gap:4px;background:#fff;border-radius:999px;padding:6px;box-shadow:0 10px 30px -16px rgba(11,27,94,.5)}
+  .nav a{padding:10px 18px;border-radius:999px;font-weight:700;font-size:.95rem;color:var(--navy);transition:background .25s,color .25s}
+  .nav a:hover{background:var(--ice)}
+  .nav a.active{background:var(--navy);color:#fff}
+  .burger{display:none}
+  .hdr .wrap{height:86px}
+  .hdr-call{display:inline-flex;padding:13px 22px;font-size:.95rem}
+  .brand img{width:54px}
+  .hero{padding:110px 0 50px}
+  .hero-row{flex-direction:row;justify-content:center;align-items:center;margin:26px 0 0}
+  .hero-row{gap:1.2vw}
+  .hw{font-size:clamp(5rem,8vw,9.4rem)}
+  .mascot{width:min(30vw,470px);margin:0}
+  .hero-sub{font-size:1.3rem;max-width:none;margin-top:10px}
+  .scrollhint{display:flex;position:absolute;left:50%;bottom:22px;transform:translateX(-50%);z-index:3;flex-direction:column;align-items:center;gap:6px;font-size:.72rem;font-weight:800;letter-spacing:.2em;color:var(--muted)}
+  .scrollhint i{width:24px;height:38px;border:2px solid var(--muted);border-radius:14px;position:relative}
+  .scrollhint i::after{content:"";position:absolute;left:50%;top:7px;width:4px;height:8px;border-radius:2px;background:var(--muted);transform:translateX(-50%);animation:sh 1.6s infinite}
+  @keyframes sh{to{transform:translate(-50%,12px);opacity:0}}
+  .marquee span{font-size:2.6rem}
+  .intro .grid{grid-template-columns:1fr 1fr;gap:70px}
+  .svc-grid{grid-template-columns:repeat(4,1fr)}
+  .svc{min-height:420px}
+  .statement .grid{grid-template-columns:1.2fr .8fr;gap:70px}
+  .why-grid{grid-template-columns:repeat(4,1fr)}
+  .why{flex-direction:column}
+  .works-scroll{margin:0;padding:8px 0 22px}
+  .works-scroll figure{flex-basis:23.5%}
+  .phead{padding:160px 0 60px}
+  .phead .wrap{grid-template-columns:1fr auto}
+  .phead .pm{position:static;width:200px;justify-self:end}
+  .sd{grid-template-columns:1fr 1fr;gap:70px;padding:50px 0}
+  .sd.flip .ph{order:2}
+  .gal{grid-template-columns:repeat(4,1fr);gap:14px}
+  .filters{margin:0;padding:4px 0 18px}
+  .about-text{grid-template-columns:1.1fr .9fr;gap:60px}
+  .tips{grid-template-columns:1fr 1fr;align-items:start}
+  .cgrid{grid-template-columns:.9fr 1.1fr;gap:40px;align-items:start}
+  .map{height:400px}
+  .mlabel{right:auto;width:300px}
+
+  .fcall{right:26px;bottom:26px;width:68px;height:68px}
+  .foot .fmascot{width:200px}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}.hw .ch{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+
+<!-- SVG sprites -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-phone" viewBox="0 0 24 24"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1l-2.3 2.2Z"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M4 5h16a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1Zm0 1 8 7 8-7"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.6" fill="none" stroke="currentColor" stroke-width="2"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="M5 12h14m-6-6 6 6-6 6"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" d="m5 12.5 4.5 4.5L19 7.5"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" d="M6 6l12 12M18 6 6 18"/></symbol>
+  <symbol id="i-plus" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" d="M12 5v14M5 12h14"/></symbol>
+  <symbol id="i-flake" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M12 2v20M3.3 7l17.4 10M3.3 17 20.7 7"/><path d="m9.5 3.5 2.5 2 2.5-2M9.5 20.5l2.5-2 2.5 2M4 10.2l3.2-.6L6 6.6M20 13.8l-3.2.6 1.2 3M4 13.8l3.2.6-1.2 3M20 10.2l-3.2-.6L18 6.6"/></g></symbol>
+  <symbol id="i-fb" viewBox="0 0 24 24"><path fill="currentColor" d="M14 8.5V6.8c0-.8.5-1 1-1h2.3V2.1L14.2 2C10.8 2 10 4.5 10 6.2v2.3H7.6v3.8H10V22h4v-9.7h3l.4-3.8H14Z"/></symbol>
+  <symbol id="i-ig" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/></g><circle cx="17.5" cy="6.5" r="1.3" fill="currentColor"/></symbol>
+  <symbol id="i-bolt" viewBox="0 0 24 24"><path fill="currentColor" d="M13 2 4 14h7l-1 8 9-12h-7l1-8Z"/></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M12 3 5 6v6c0 4.4 3 7.8 7 9 4-1.2 7-4.6 7-9V6l-7-3Z"/><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="m9 12 2.2 2.2L15.5 10"/></symbol>
+  <symbol id="i-hand" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M7 11V6.5a1.5 1.5 0 0 1 3 0V10m0-.5v-5a1.5 1.5 0 0 1 3 0V10m0-3.5a1.5 1.5 0 0 1 3 0V11m0-2a1.5 1.5 0 0 1 3 0v4.5c0 4-3 7.5-7 7.5h-.6c-2.4 0-4.2-1-5.6-3l-2.6-3.8a1.5 1.5 0 0 1 2.4-1.8L7 14"/></symbol>
+  <symbol id="i-star" viewBox="0 0 24 24"><path fill="currentColor" d="m12 2.5 2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5-4.8-4.6 6.6-.9 2.9-6Z"/></symbol>
+</svg>
+
+<div class="veil first" id="veil"><div class="bg2"></div><div class="bg"></div><img src="assets/snesko-logo-sm.webp" alt=""><div class="vt" id="vt">Sneško</div></div>
+
+<header class="hdr" id="hdr">
+  <div class="wrap">
+    <a href="#/" class="brand" data-link aria-label="Sneško Frigo Servis – početna">
+      <img src="assets/snesko-logo-sm.webp" alt="Sneško logo">
+      <span><b>SNEŠKO</b><small>Frigo servis</small></span>
+    </a>
+    <nav class="nav" id="nav">
+      <a href="#/" data-link data-p="pocetna">Početna</a>
+      <a href="#/usluge" data-link data-p="usluge">Usluge</a>
+      <a href="#/o-nama" data-link data-p="o-nama">O nama</a>
+      <a href="#/saveti" data-link data-p="saveti">Saveti</a>
+      <a href="#/kontakt" data-link data-p="kontakt">Kontakt</a>
+    </nav>
+    <a class="btn btn-call hdr-call" href="tel:+38163626525"><svg class="ring"><use href="#i-phone"/></svg>Pozovite nas</a>
+    <button class="burger" id="burger" aria-label="Otvori meni"><span></span></button>
+  </div>
+</header>
+
+<div class="mmenu" id="mmenu" aria-hidden="true">
+  <canvas id="snowMenu"></canvas>
+  <div class="top">
+    <a href="#/" class="brand" data-link><img src="assets/snesko-logo-sm.webp" alt=""><span><b>SNEŠKO</b><small style="color:var(--gold)">Frigo servis</small></span></a>
+    <button class="mclose" id="mclose" aria-label="Zatvori meni"><svg><use href="#i-x"/></svg></button>
+  </div>
+  <nav>
+    <a href="#/" data-link data-p="pocetna"><i>01</i>Početna</a>
+    <a href="#/usluge" data-link data-p="usluge"><i>02</i>Usluge</a>
+    <a href="#/o-nama" data-link data-p="o-nama"><i>03</i>O nama</a>
+    <a href="#/saveti" data-link data-p="saveti"><i>04</i>Saveti</a>
+    <a href="#/kontakt" data-link data-p="kontakt"><i>05</i>Kontakt</a>
+  </nav>
+  <div class="mfoot">
+    <a class="btn btn-call" href="tel:+38163626525"><svg class="ring"><use href="#i-phone"/></svg>Pozovite nas</a>
+    <p>Orlovac 8/a, Užice · snesko52@gmail.com</p>
+  </div>
+</div>
+
+<main id="main">
+
+<!-- ================= POČETNA ================= -->
+<div class="page" data-page="pocetna">
+  <section class="hero" id="hero">
+    <canvas class="snow" id="snowHero"></canvas>
+    <div class="wrap">
+      <span class="chip fade" style="animation-delay:.2s"><span class="dot"><svg><use href="#i-flake"/></svg></span>Vaš pouzdani partner za</span>
+      <h1 class="hero-row" aria-label="Ugradnju i servis klima uređaja i rashladnih sistema">
+        <span class="hw l" data-split>Ugradnju</span>
+        <span class="mascot" id="mascot" role="button" aria-label="Sneško">
+          <span class="halo"></span>
+          <span class="orbit"><svg viewBox="0 0 200 200"><defs><path id="circ" d="M100 100m-86 0a86 86 0 1 1 172 0a86 86 0 1 1-172 0"/></defs><text font-family="Manrope, Arial, sans-serif" font-weight="800" font-size="11.5" letter-spacing="3.2" fill="#1673D9"><textPath href="#circ">KLIMA UREĐAJI ❄ TOPLOTNE PUMPE ❄ RASHLADNE KOMORE ❄ VENTILACIJE ❄</textPath></text></svg></span>
+          <img src="assets/snesko-logo.webp" alt="Sneško – maskota Frigo servisa Sneško">
+          <span class="tap">Dodirni me!</span>
+        </span>
+        <span class="hw r" data-split>i servis</span>
+      </h1>
+      <p class="hero-sub fade" style="animation-delay:1.1s">klima uređaja <span>i rashladnih sistema.</span></p>
+      <div class="cta-row fade" style="animation-delay:1.4s">
+        <a class="btn btn-call" href="tel:+38163626525"><svg class="ring"><use href="#i-phone"/></svg>Pozovite nas</a>
+        <a class="btn btn-ghost" href="#/usluge" data-link>Naše usluge<svg><use href="#i-arrow"/></svg></a>
+      </div>
+    </div>
+    <div class="scrollhint"><i></i>SKROL</div>
+  </section>
+
+  <div class="marquee"><div class="track" data-mq>
+    <span>Klima uređaji <svg><use href="#i-flake"/></svg> Toplotne pumpe <svg><use href="#i-flake"/></svg> Rashladne komore <svg><use href="#i-flake"/></svg> Ventilacije <svg><use href="#i-flake"/></svg></span>
+  </div></div>
+
+  <section class="intro pad">
+    <div class="wrap grid">
+      <div class="photo-stack rv l">
+        <div class="p1"><img src="assets/serviser-klima.webp" alt="Sneško serviser na servisu klima uređaja" loading="lazy"></div>
+        <div class="p2"><img src="assets/rad-pumpa-3.webp" alt="Ugradnja toplotne pumpe – Sneško" loading="lazy"></div>
+        <div class="badge"><b>17+</b><span>godina<br>iskustva</span></div>
+      </div>
+      <div>
+        <span class="eyebrow rv"><svg><use href="#i-flake"/></svg>Stručnost. Pouzdanost. Kvalitet.</span>
+        <h2 class="title rv d1">Dobrodošli u Sneško <em>Frigo Servis</em></h2>
+        <p class="lead rv d2">Mi smo specijalizovani servis za ugradnju, održavanje i popravku klima uređaja i rashladnih sistema. Dugogodišnje iskustvo, stručnost i posvećenost kvalitetu garantuju pouzdanu i brzu uslugu za naše klijente.</p>
+        <ul class="ticks">
+          <li class="rv d1"><span><svg><use href="#i-check"/></svg></span>Stručni i sertifikovani serviseri</li>
+          <li class="rv d2"><span><svg><use href="#i-check"/></svg></span>Pouzdana i kvalitetna usluga</li>
+          <li class="rv d3"><span><svg><use href="#i-check"/></svg></span>Radimo sa svim vrstama i brendovima</li>
+        </ul>
+        <a class="btn btn-ghost rv" href="#/o-nama" data-link>Više o nama<svg><use href="#i-arrow"/></svg></a>
+      </div>
+    </div>
+  </section>
+
+  <section class="pad" style="padding-top:0">
+    <div class="wrap">
+      <span class="eyebrow rv"><svg><use href="#i-flake"/></svg>Servis</span>
+      <h2 class="title rv d1">Specijalizovani <em>smo za</em></h2>
+      <div class="svc-grid">
+        <a class="svc rv" href="#/usluge" data-link data-to="s-klime"><img src="assets/usluga-klima.webp" alt="Klima uređaji" loading="lazy"><div class="in"><div><span class="num">01</span><h3>Klima<br>uređaje</h3></div><span class="go"><svg><use href="#i-arrow"/></svg></span></div></a>
+        <a class="svc rv d1" href="#/usluge" data-link data-to="s-pumpe"><img src="assets/rad-pumpa-1.webp" alt="Toplotne pumpe" loading="lazy"><div class="in"><div><span class="num">02</span><h3>Toplotne<br>pumpe</h3></div><span class="go"><svg><use href="#i-arrow"/></svg></span></div></a>
+        <a class="svc rv d2" href="#/usluge" data-link data-to="s-komore"><img src="assets/rad-komora-3.webp" alt="Rashladne komore" loading="lazy"><div class="in"><div><span class="num">03</span><h3>Rashladne<br>komore</h3></div><span class="go"><svg><use href="#i-arrow"/></svg></span></div></a>
+        <a class="svc rv d3" href="#/usluge" data-link data-to="s-ventilacije"><img src="assets/rad-ventilacija-1.webp" alt="Ventilacije" loading="lazy"><div class="in"><div><span class="num">04</span><h3>Ventila-<br>cije</h3></div><span class="go"><svg><use href="#i-arrow"/></svg></span></div></a>
+      </div>
+    </div>
+  </section>
+
+  <section class="statement pad">
+    <svg class="big-flake"><use href="#i-flake"/></svg>
+    <div class="wrap grid">
+      <div>
+        <span class="eyebrow rv"><svg><use href="#i-flake"/></svg>Toplotne pumpe</span>
+        <blockquote class="rv d1" style="margin-top:16px">Specijalizovani smo za <em>toplotne pumpe</em> koje pružaju efikasna i <strong>ekološki prihvatljiva</strong> rešenja.</blockquote>
+        <div class="cta-row rv d2" style="margin-top:28px;justify-content:flex-start">
+          <a class="btn btn-call" href="tel:+38163626525"><svg class="ring"><use href="#i-phone"/></svg>Pozovite nas</a>
+        </div>
+      </div>
+      <div class="arch rv z"><img src="assets/rad-pumpa-2.webp" alt="Toplotna pumpa – ugradnja Sneško" loading="lazy"><span class="tag">❄ Naš rad</span></div>
+    </div>
+  </section>
+
+  <section class="stats pad">
+    <canvas id="snowStats"></canvas>
+    <div class="wrap">
+      <div class="head"><span class="eyebrow rv"><svg><use href="#i-flake"/></svg>Frigo servis Sneško</span><h2 class="title rv d1">U brojkama</h2></div>
+      <div class="grid">
+        <div class="stat rv"><b><span data-count="8432">0</span></b><span>Zadovoljnih klijenata</span></div>
+        <div class="stat rv d1"><b><span data-count="17">0</span><sup>+</sup></b><span>Godina iskustva</span></div>
+        <div class="stat rv d2"><b><span data-count="32">0</span></b><span>Realizovana projekta</span></div>
+        <div class="stat rv d3"><b><span data-count="8">0</span></b><span>Stručnih članova tima</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="pad">
+    <div class="wrap">
+      <span class="eyebrow rv"><svg><use href="#i-flake"/></svg>Zašto izabrati nas?</span>
+      <h2 class="title rv d1">Kvalitet je <em>na prvom mestu</em></h2>
+      <div class="why-grid">
+        <div class="why rv"><span class="ic"><svg><use href="#i-star"/></svg></span><h3>17+ godina iskustva u radu sa klima uređajima</h3></div>
+        <div class="why rv d1"><span class="ic"><svg><use href="#i-bolt"/></svg></span><h3>Brza intervencija i pouzdana usluga</h3></div>
+        <div class="why rv d2"><span class="ic"><svg><use href="#i-shield"/></svg></span><h3>Garancija na izvršene radove</h3></div>
+        <div class="why rv d3"><span class="ic"><svg><use href="#i-hand"/></svg></span><h3>Korektan i profesionalan pristup svakom klijentu</h3></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="pad" style="padding-top:0">
+    <div class="wrap">
+      <span class="eyebrow rv"><svg><use href="#i-flake"/></svg>Fotogalerija</span>
+      <h2 class="title rv d1">Naši <em>radovi</em></h2>
+      <div class="works-scroll rv">
+        <figure><img src="assets/rad-klima-1.webp" alt="Klima uređaj" loading="lazy"><figcaption>Klima uređaji</figcaption></figure>
+        <figure><img src="assets/rad-pumpa-4.webp" alt="Toplotna pumpa" loading="lazy"><figcaption>Toplotne pumpe</figcaption></figure>
+        <figure><img src="assets/rad-komora-1.webp" alt="Rashladna komora" loading="lazy"><figcaption>Rashladne komore</figcaption></figure>
+        <figure><img src="assets/rad-klima-3.webp" alt="Klima uređaj" loading="lazy"><figcaption>Klima uređaji</figcaption></figure>
+        <figure><img src="assets/rad-komora-agregat.webp" alt="Rashladna komora" loading="lazy"><figcaption>Rashladne komore</figcaption></figure>
+        <figure><img src="assets/rad-pumpa-1.webp" alt="Toplotna pumpa" loading="lazy"><figcaption>Toplotne pumpe</figcaption></figure>
+      </div>
+      <div style="display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap">
+        <span class="swipe">Prevucite <svg viewBox="0 0 24 24"><use href="#i-arrow"/></svg></span>
+        <a class="btn btn-ghost" href="#/usluge" data-link data-to="galerija">Cela galerija<svg><use href="#i-arrow"/></svg></a>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- ================= USLUGE ================= -->
+<div class="page" data-page="usluge">
+  <section class="phead">
+    <canvas class="snow-p"></canvas>
+    <div class="wrap">
+      <div>
+        <p class="crumbs"><a href="#/" data-link>Početna</a> / Usluge</p>
+        <h1>Specijalizovani <em>smo za</em></h1>
+        <p class="lead" style="margin-top:14px;max-width:46ch">Ugradnja, održavanje i popravka – kako za domaćinstva tako i za poslovne objekte. Radimo sa svim vrstama i brendovima klima i rashladnih uređaja.</p>
+      </div>
+      <img class="pm" src="assets/snesko-logo-sm.webp" alt="">
+    </div>
+  </section>
+  <section style="padding-bottom:40px">
+    <div class="wrap">
+      <div class="sd" id="s-klime">
+        <div class="ph rv l"><img src="assets/rad-klima-2.webp" alt="Klima uređaji" loading="lazy"><span class="n">01</span></div>
+        <div class="rv r"><h3>Klima uređaji</h3><p>Nudimo profesionalnu ugradnju, servis i održavanje klima uređaja uz brzu reakciju i korektan pristup svakom klijentu.</p>
+          <div class="pills"><span>Ugradnja</span><span>Održavanje</span><span>Popravka</span><span>Svi brendovi</span></div>
+          <a class="btn btn-call" href="tel:+38163626525"><svg class="ring"><use href="#i-phone"/></svg>Pozovite nas</a></div>
+      </div>
+      <div class="sd flip" id="s-pumpe">
+        <div class="ph rv r"><img src="assets/rad-pumpa-3.webp" alt="Toplotne pumpe" loading="lazy"><span class="n">02</span></div>
+        <div class="rv l"><h3>Toplotne pumpe</h3><p>Specijalizovani smo za toplotne pumpe koje pružaju efikasna i ekološki prihvatljiva rešenja.</p>
+          <div class="pills"><span>Ugradnja</span><span>Održavanje</span><span>Popravka</span></div>
+          <a class="btn btn-call" href="tel:+38163626525"><svg class="ring"><use href="#i-phone"/></svg>Pozovite nas</a></div>
+      </div>
+      <div class="sd" id="s-komore">
+        <div class="ph rv l"><img src="assets/rad-komora-3.webp" alt="Rashladne komore" loading="lazy"><span class="n">03</span></div>
+        <div class="rv r"><h3>Rashladne komore</h3><p>Ugradnja, održavanje i popravka rashladnih sistema – za domaćinstva i poslovne objekte.</p>
+          <div class="pills"><span>Ugradnja</span><span>Održavanje</span><span>Popravka</span></div>
+          <a class="btn btn-call" href="tel:+38163626525"><svg class="ring"><use href="#i-phone"/></svg>Pozovite nas</a></div>
+      </div>
+      <div class="sd flip" id="s-ventilacije">
+        <div class="ph rv r"><img src="assets/usluga-ventilacija.webp" alt="Ventilacije" loading="lazy"><span class="n">04</span></div>
+        <div class="rv l"><h3>Ventilacije</h3><p>Ventilacioni sistemi za domaćinstva i poslovne objekte – stručno, pouzdano i kvalitetno.</p>
+          <div class="pills"><span>Ugradnja</span><span>Održavanje</span><span>Popravka</span></div>
+          <a class="btn btn-call" href="tel:+38163626525"><svg class="ring"><use href="#i-phone"/></svg>Pozovite nas</a></div>
+      </div>
+    </div>
+  </section>
+  <div class="marquee alt"><div class="track" data-mq><span>Stručnost <svg><use href="#i-flake"/></svg> Pouzdanost <svg><use href="#i-flake"/></svg> Kvalitet <svg><use href="#i-flake"/></svg></span></div></div>
+  <section class="pad" id="galerija">
+    <div class="wrap">
+      <span class="eyebrow rv"><svg><use href="#i-flake"/></svg>Fotogalerija</span>
+      <h2 class="title rv d1">Pogledajte <em>naše radove</em></h2>
+      <p class="lead rv" style="margin:-6px 0 18px">Kliknite na sliku da je uvećate.</p>
+      <div class="filters" id="filters">
+        <button class="on" data-f="all">Sve</button><button data-f="k">Klima uređaji</button><button data-f="tp">Toplotne pumpe</button><button data-f="rk">Rashladne komore</button><button data-f="v">Ventilacije</button>
+      </div>
+      <div class="gal" id="gal">
+        <a href="assets/rad-klima-1.webp" data-c="k"><img src="assets/rad-klima-1.webp" alt="Klima uređaj" loading="lazy"><span>Klima uređaji</span></a>
+        <a href="assets/rad-pumpa-2.webp" data-c="tp"><img src="assets/rad-pumpa-2.webp" alt="Toplotna pumpa" loading="lazy"><span>Toplotne pumpe</span></a>
+        <a href="assets/rad-komora-agregat.webp" data-c="rk"><img src="assets/rad-komora-agregat.webp" alt="Rashladna komora" loading="lazy"><span>Rashladne komore</span></a>
+        <a href="assets/rad-klima-2.webp" data-c="k"><img src="assets/rad-klima-2.webp" alt="Klima uređaj" loading="lazy"><span>Klima uređaji</span></a>
+        <a href="assets/rad-pumpa-3.webp" data-c="tp"><img src="assets/rad-pumpa-3.webp" alt="Toplotna pumpa" loading="lazy"><span>Toplotne pumpe</span></a>
+        <a href="assets/rad-ventilacija-1.webp" data-c="v"><img src="assets/rad-ventilacija-1.webp" alt="Ventilacija" loading="lazy"><span>Ventilacije</span></a>
+        <a href="assets/rad-komora-1.webp" data-c="rk"><img src="assets/rad-komora-1.webp" alt="Rashladna komora" loading="lazy"><span>Rashladne komore</span></a>
+        <a href="assets/rad-pumpa-1.webp" data-c="tp"><img src="assets/rad-pumpa-1.webp" alt="Toplotna pumpa" loading="lazy"><span>Toplotne pumpe</span></a>
+        <a href="assets/rad-klima-3.webp" data-c="k"><img src="assets/rad-klima-3.webp" alt="Klima uređaj" loading="lazy"><span>Klima uređaji</span></a>
+        <a href="assets/rad-komora-3.webp" data-c="rk"><img src="assets/rad-komora-3.webp" alt="Rashladna komora" loading="lazy"><span>Rashladne komore</span></a>
+        <a href="assets/rad-pumpa-4.webp" data-c="tp"><img src="assets/rad-pumpa-4.webp" alt="Toplotna pumpa" loading="lazy"><span>Toplotne pumpe</span></a>
+        <a href="assets/usluga-ventilacija.webp" data-c="v"><img src="assets/usluga-ventilacija.webp" alt="Ventilacija" loading="lazy"><span>Ventilacije</span></a>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- ================= O NAMA ================= -->
+<div class="page" data-page="o-nama">
+  <section class="phead">
+    <canvas class="snow-p"></canvas>
+    <div class="wrap">
+      <div>
+        <p class="crumbs"><a href="#/" data-link>Početna</a> / O nama</p>
+        <h1>Frigo servis <em>Sneško</em></h1>
+        <p class="lead" style="margin-top:14px;max-width:46ch">Vaš pouzdani partner za hlađenje i klimatizaciju.</p>
+      </div>
+      <img class="pm" src="assets/snesko-logo-sm.webp" alt="">
+    </div>
+  </section>
+  <section class="pad" style="padding-top:40px">
+    <div class="wrap about-text">
+      <div>
+        <h2 class="motto rv"><span>Stručnost.</span><span>Pouzdanost.</span><span>Kvalitet.</span></h2>
+        <p class="lead rv d1" style="margin-top:22px">Mi smo specijalizovani servis za ugradnju, održavanje i popravku klima uređaja i rashladnih sistema. Dugogodišnje iskustvo, stručnost i posvećenost kvalitetu garantuju pouzdanu i brzu uslugu za naše klijente. Radimo sa svim vrstama i brendovima klima i rashladnih uređaja, kako za domaćinstva tako i za poslovne objekte.</p>
+        <p class="lead rv d2" style="margin-top:14px">Nudimo profesionalnu ugradnju, servis i održavanje klima uređaja uz brzu reakciju i korektan pristup svakom klijentu. <b style="color:var(--navy)">Kvalitet, sigurnost i zadovoljstvo su na prvom mestu.</b></p>
+      </div>
+      <div class="ill rv z"><img src="assets/serviser-ilustracija.webp" alt="Sneško serviser" loading="lazy"></div>
+    </div>
+  </section>
+  <section class="stats pad">
+    <canvas class="snow-s"></canvas>
+    <div class="wrap">
+      <div class="grid">
+        <div class="stat rv"><b><span data-count="8432">0</span></b><span>Zadovoljnih klijenata</span></div>
+        <div class="stat rv d1"><b><span data-count="17">0</span><sup>+</sup></b><span>Godina iskustva</span></div>
+        <div class="stat rv d2"><b><span data-count="32">0</span></b><span>Realizovana projekta</span></div>
+        <div class="stat rv d3"><b><span data-count="8">0</span></b><span>Stručnih članova tima</span></div>
+      </div>
+    </div>
+  </section>
+  <section class="pad">
+    <div class="wrap">
+      <span class="eyebrow rv"><svg><use href="#i-star"/></svg>Google recenzije</span>
+      <h2 class="title rv d1">Šta kažu <em>klijenti</em></h2>
+      <div class="revs" id="revs">
+        <div class="rev rv"><div class="card"><div class="q">“</div><p data-full="Sve preporuke za ovaj servis, najbolji i najkvalitetniji u Užicu i okolini. Brzo, profesionalno i kvalitetno 👍🏻👍🏻👍🏻"></p><div class="who"><span class="av">A</span><div><b>Anđela Simović</b><span class="stars"><i style="width:100%"></i></span></div></div></div></div>
+        <div class="rev rv d1"><div class="card"><div class="q">“</div><p data-full="Komunikacija brza, realizacija još brža. Svaka čast, servis za svaku pohvalu. Iskrena preporuka"></p><div class="who"><span class="av">S</span><div><b>Slavica Životić</b><span class="stars"><i style="width:100%"></i></span></div></div></div></div>
+      </div>
+    </div>
+  </section>
+  <section class="pad" style="padding-top:0">
+    <div class="wrap intro"><div class="grid">
+      <div class="photo-stack rv l">
+        <div class="p1"><img src="assets/serviser-pumpa.webp" alt="Sneško serviser" loading="lazy"></div>
+        <div class="p2"><img src="assets/rad-komora-1.webp" alt="Rashladna komora" loading="lazy"></div>
+      </div>
+      <div>
+        <span class="eyebrow rv"><svg><use href="#i-flake"/></svg>Zašto izabrati nas?</span>
+        <ul class="ticks">
+          <li class="rv"><span><svg><use href="#i-check"/></svg></span>17+ godina iskustva u radu sa klima uređajima</li>
+          <li class="rv d1"><span><svg><use href="#i-check"/></svg></span>Brza intervencija i pouzdana usluga</li>
+          <li class="rv d2"><span><svg><use href="#i-check"/></svg></span>Garancija na izvršene radove</li>
+          <li class="rv d3"><span><svg><use href="#i-check"/></svg></span>Korektan i profesionalan pristup svakom klijentu</li>
+        </ul>
+        <a class="btn btn-call rv" href="tel:+38163626525"><svg class="ring"><use href="#i-phone"/></svg>Pozovite nas</a>
+      </div>
+    </div></div>
+  </section>
+</div>
+
+<!-- ================= SAVETI ================= -->
+<div class="page" data-page="saveti">
+  <section class="phead">
+    <canvas class="snow-p"></canvas>
+    <div class="wrap">
+      <div>
+        <p class="crumbs"><a href="#/" data-link>Početna</a> / Saveti</p>
+        <h1>Saveti <em>Sneška</em></h1>
+        <p class="lead" style="margin-top:14px;max-width:46ch">Nekoliko korisnih saveta kako da vaši uređaji rade duže i bez kvarova.</p>
+      </div>
+      <img class="pm" src="assets/snesko-logo-sm.webp" alt="">
+    </div>
+  </section>
+  <section class="pad" style="padding-top:30px">
+    <div class="wrap tips">
+      <details class="tip rv" open><summary><span class="n">01</span>Redovno čistite filtere klima uređaja<span class="pl"><svg><use href="#i-plus"/></svg></span></summary><div class="body">Filteri unutrašnje jedinice skupljaju prašinu. Izvadite ih, operite mlakom vodom i dobro osušite pre vraćanja. Čist filter znači bolji protok vazduha, čistiji vazduh u prostoriji i manju potrošnju struje.</div></details>
+      <details class="tip rv d1"><summary><span class="n">02</span>Zakažite servis pre sezone<span class="pl"><svg><use href="#i-plus"/></svg></span></summary><div class="body">Najbolje je da uređaj proverite pre leta i pre zime, dok još nije u punom radu. Redovnim održavanjem kvar se lakše spreči nego popravi.</div></details>
+      <details class="tip rv"><summary><span class="n">03</span>Toplotna pumpa zimi<span class="pl"><svg><use href="#i-plus"/></svg></span></summary><div class="body">Spoljnu jedinicu držite slobodnom od snega i leda i ne prekrivajte je. Oko nje ostavite dovoljno prostora da vazduh nesmetano struji.</div></details>
+      <details class="tip rv d1"><summary><span class="n">04</span>Čuvajte hladnoću u rashladnoj komori<span class="pl"><svg><use href="#i-plus"/></svg></span></summary><div class="body">Povremeno proverite zaptivke na vratima i ne držite vrata otvorena duže nego što je potrebno. Tako komora lakše drži temperaturu i manje troši.</div></details>
+      <details class="tip rv"><summary><span class="n">05</span>Kada je vreme da pozovete servis?<span class="pl"><svg><use href="#i-plus"/></svg></span></summary><div class="body">Pozovite servis ako primetite:<ul><li>neobične zvukove ili vibracije,</li><li>curenje vode iz unutrašnje jedinice,</li><li>neprijatan miris pri uključivanju,</li><li>slabije hlađenje ili grejanje nego ranije.</li></ul></div></details>
+      <details class="tip rv d1"><summary><span class="n">06</span>Pravilna temperatura<span class="pl"><svg><use href="#i-plus"/></svg></span></summary><div class="body">Leti ne podešavajte klimu mnogo hladnije od spoljne temperature – razlika od nekoliko stepeni je prijatnija za zdravlje i štedi energiju.</div></details>
+    </div>
+    <div class="wrap" style="margin-top:30px"><div class="rv" style="background:var(--navy);color:#fff;border-radius:var(--r);padding:28px 22px;display:grid;gap:16px;align-items:center;text-align:center">
+      <h3 class="display" style="font-size:clamp(2rem,9vw,3rem)">Niste sigurni šta je problem?</h3>
+      <a class="btn btn-call" href="tel:+38163626525"><svg class="ring"><use href="#i-phone"/></svg>Pozovite nas</a>
+    </div></div>
+  </section>
+</div>
+
+<!-- ================= KONTAKT ================= -->
+<div class="page" data-page="kontakt">
+  <section class="phead">
+    <canvas class="snow-p"></canvas>
+    <div class="wrap">
+      <div>
+        <p class="crumbs"><a href="#/" data-link>Početna</a> / Kontakt</p>
+        <h1>Kontaktiraj <em>nas</em></h1>
+        <p class="lead" style="margin-top:14px;max-width:46ch">Ukoliko imate bilo kakvih pitanja, kontaktirajte nas.</p>
+      </div>
+      <img class="pm" src="assets/snesko-logo-sm.webp" alt="">
+    </div>
+  </section>
+  <section class="pad" style="padding-top:30px">
+    <div class="wrap cgrid">
+      <div>
+        <div class="cards">
+          <a class="cc rv" href="tel:+38163626525"><span class="ic" style="background:var(--red)"><svg><use href="#i-phone"/></svg></span><span><small>Telefon</small><b>+381 63 626 525</b></span></a>
+          <a class="cc rv d1" href="mailto:snesko52@gmail.com"><span class="ic"><svg><use href="#i-mail"/></svg></span><span><small>E-mail</small><b>snesko52@gmail.com</b></span></a>
+          <a class="cc rv d2" href="https://share.google/A6Rftq47DeLtqtR2z" target="_blank" rel="noopener"><span class="ic" style="background:var(--gold)"><svg><use href="#i-pin"/></svg></span><span><small>Gde nas pronaći</small><b>Orlovac 8/a, Užice</b></span></a>
+          <a class="cc rv d3" href="https://www.facebook.com/snesko52/" target="_blank" rel="noopener"><span class="ic" style="background:#1877F2"><svg><use href="#i-fb"/></svg></span><span><small>Facebook</small><b>snesko52</b></span></a>
+          <a class="cc rv d3" href="https://www.instagram.com/snesko52_frigo_servis/" target="_blank" rel="noopener"><span class="ic" style="background:linear-gradient(45deg,#F58529,#DD2A7B,#8134AF)"><svg><use href="#i-ig"/></svg></span><span><small>Instagram</small><b>snesko52_frigo_servis</b></span></a>
+        </div>
+        <a class="map rv" style="margin-top:16px" href="https://share.google/A6Rftq47DeLtqtR2z" target="_blank" rel="noopener" aria-label="Otvori lokaciju u Google mapama">
+          <img class="mapimg" src="assets/mapa.webp" alt="Mapa – Orlovac 8/a, Užice">
+          <span class="mpin"><span class="pin"><img src="assets/snesko-logo-sm.webp" alt=""></span><span class="pulse"></span></span>
+          <span class="mlabel"><b>Sneško Frigo Servis</b><span>Orlovac 8/a, Užice</span><i>Otvori u Google mapama →</i></span>
+          <small class="osm">© OpenStreetMap</small>
+        </a>
+      </div>
+      <form class="form rv" id="cform" action="https://formsubmit.co/snesko52@gmail.com" method="POST">
+        <h3>Pošaljite poruku</h3>
+        <input type="hidden" name="_subject" value="Nova poruka sa sajta – Sneško Frigo Servis">
+        <input type="hidden" name="_template" value="table">
+        <input type="hidden" name="_captcha" value="false">
+        <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
+        <div class="field"><input id="f1" name="Ime i prezime" placeholder=" " required><label for="f1">Vaše ime i prezime</label></div>
+        <div class="field"><input id="f2" type="email" name="email" placeholder=" " required><label for="f2">Vaša e-mail adresa</label></div>
+        <div class="field"><input id="f3" type="tel" name="Telefon" placeholder=" "><label for="f3">Broj telefona (opciono)</label></div>
+        <div class="field"><input id="f4" name="Naslov" placeholder=" " required><label for="f4">Naslov</label></div>
+        <div class="field"><textarea id="f5" name="Poruka" placeholder=" " required></textarea><label for="f5">Poruka</label></div>
+        <button class="btn btn-call" type="submit"><svg><use href="#i-mail"/></svg>Pošalji poruku</button>
+        <div class="fmsg" id="fmsg"></div>
+      </form>
+    </div>
+  </section>
+</div>
+
+<!-- ================= USLOVI ================= -->
+<div class="page" data-page="uslovi">
+  <section class="phead"><canvas class="snow-p"></canvas><div class="wrap"><div><p class="crumbs"><a href="#/" data-link>Početna</a> / Uslovi korišćenja</p><h1>Uslovi <em>korišćenja</em></h1></div></div></section>
+  <section class="pad" style="padding-top:20px"><div class="wrap legal">
+    <p>Korišćenjem sajta Sneško Frigo Servis prihvatate sledeće uslove korišćenja. Molimo vas da ih pažljivo pročitate.</p>
+    <h3>1. Opšte informacije</h3><p>Sajt je informativnog karaktera i predstavlja usluge Sneško Frigo Servisa, Orlovac 8/a, Užice. Kontakt: +381 63 626 525, snesko52@gmail.com.</p>
+    <h3>2. Sadržaj sajta</h3><p>Trudimo se da informacije na sajtu budu tačne i ažurne, ali ne garantujemo da su u svakom trenutku potpune. Zadržavamo pravo izmene sadržaja bez prethodne najave.</p>
+    <h3>3. Intelektualna svojina</h3><p>Tekstovi, fotografije, logo i maskota Sneško vlasništvo su Sneško Frigo Servisa i ne smeju se koristiti bez pisane saglasnosti.</p>
+    <h3>4. Ponude i cene</h3><p>Informacije na sajtu ne predstavljaju obavezujuću ponudu. Tačna cena i uslovi rada dogovaraju se direktno, nakon uvida u konkretan posao.</p>
+    <h3>5. Ograničenje odgovornosti</h3><p>Ne odgovaramo za eventualnu štetu nastalu korišćenjem informacija sa sajta, kao ni za sadržaj spoljnih sajtova na koje sajt upućuje.</p>
+    <h3>6. Izmene uslova</h3><p>Ove uslove možemo povremeno menjati. Izmene važe od trenutka objavljivanja na sajtu.</p>
+  </div></section>
+</div>
+
+<!-- ================= PRIVATNOST ================= -->
+<div class="page" data-page="privatnost">
+  <section class="phead"><canvas class="snow-p"></canvas><div class="wrap"><div><p class="crumbs"><a href="#/" data-link>Početna</a> / Politika privatnosti</p><h1>Politika <em>privatnosti</em></h1></div></div></section>
+  <section class="pad" style="padding-top:20px"><div class="wrap legal">
+    <p>Sneško Frigo Servis poštuje vašu privatnost i lične podatke obrađuje u skladu sa Zakonom o zaštiti podataka o ličnosti Republike Srbije.</p>
+    <h3>1. Koje podatke prikupljamo</h3><p>Prikupljamo samo podatke koje nam sami pošaljete putem kontakt forme, telefona ili e-maila: ime i prezime, e-mail adresu, broj telefona i sadržaj poruke.</p>
+    <h3>2. Svrha obrade</h3><p>Podatke koristimo isključivo da bismo odgovorili na vaš upit i dogovorili uslugu. Ne koristimo ih za druge svrhe i ne prodajemo ih trećim licima.</p>
+    <h3>3. Slanje forme</h3><p>Poruke sa kontakt forme prosleđuju se na naš e-mail putem servisa FormSubmit.</p>
+    <h3>4. Čuvanje podataka</h3><p>Podatke čuvamo onoliko koliko je potrebno za komunikaciju i izvršenje usluge.</p>
+    <h3>5. Vaša prava</h3><p>Imate pravo da zatražite uvid, ispravku ili brisanje svojih podataka. Pišite nam na snesko52@gmail.com.</p>
+    <h3>6. Kolačići</h3><p>Sajt ne koristi kolačiće za praćenje. Ugrađena Google mapa može koristiti sopstvene kolačiće u skladu sa pravilima Google-a.</p>
+  </div></section>
+</div>
+
+</main>
+
+<!-- ================= FOOTER ================= -->
+<footer class="foot" id="foot">
+  <canvas id="snowFoot"></canvas>
+  <div class="wrap">
+    <div class="call">
+      <span class="ftag">❄ Brza intervencija</span>
+      <h2>Pozovite<br>Sneška</h2>
+      <img class="fmascot" id="fmascot" src="assets/snesko-logo-sm.webp" alt="Sneško">
+      <div><a class="bignum" href="tel:+38163626525"><svg><use href="#i-phone"/></svg>063 626 525</a></div>
+      <p class="s">Vaš pouzdani partner za hlađenje i klimatizaciju. Kvalitet, sigurnost i zadovoljstvo su na prvom mestu.</p>
+      <a class="btn btn-call" href="tel:+38163626525"><svg class="ring"><use href="#i-phone"/></svg>Pozovite nas</a>
+    </div>
+    <div class="fcols">
+      <div>
+        <a href="#/" class="brand" data-link><img src="assets/snesko-logo-sm.webp" alt=""><span><b style="color:#fff">SNEŠKO</b><small style="color:var(--gold)">Frigo servis</small></span></a>
+        <p style="margin-top:12px">Ugradnja, održavanje i popravka klima uređaja i rashladnih sistema.</p>
+        <div class="soc"><a href="https://www.facebook.com/snesko52/" target="_blank" rel="noopener" aria-label="Facebook"><svg><use href="#i-fb"/></svg></a><a href="https://www.instagram.com/snesko52_frigo_servis/" target="_blank" rel="noopener" aria-label="Instagram"><svg><use href="#i-ig"/></svg></a></div>
+      </div>
+      <div><h4>Stranice</h4><ul><li><a href="#/" data-link>Početna</a></li><li><a href="#/usluge" data-link>Usluge</a></li><li><a href="#/o-nama" data-link>O nama</a></li><li><a href="#/saveti" data-link>Saveti</a></li><li><a href="#/kontakt" data-link>Kontakt</a></li></ul></div>
+      <div><h4>Usluge</h4><ul><li><a href="#/usluge" data-link data-to="s-klime">Klima uređaji</a></li><li><a href="#/usluge" data-link data-to="s-pumpe">Toplotne pumpe</a></li><li><a href="#/usluge" data-link data-to="s-komore">Rashladne komore</a></li><li><a href="#/usluge" data-link data-to="s-ventilacije">Ventilacije</a></li></ul></div>
+      <div><h4>Gde nas pronaći</h4><ul><li><a href="https://share.google/A6Rftq47DeLtqtR2z" target="_blank" rel="noopener">Orlovac 8/a, Užice</a></li><li><a href="tel:+38163626525">+381 63 626 525</a></li><li><a href="mailto:snesko52@gmail.com">snesko52@gmail.com</a></li></ul></div>
+    </div>
+    <div class="fbottom">
+      <span>© <span id="yr">2026</span> Sneško Frigo Servis. Sva prava zadržana.</span>
+      <span><a href="#/uslovi" data-link>Uslovi korišćenja</a> · <a href="#/privatnost" data-link>Politika privatnosti</a></span>
+    </div>
+  </div>
+</footer>
+
+<a class="fcall" href="tel:+38163626525" aria-label="Pozovite nas"><svg><use href="#i-phone"/></svg></a>
+
+<div class="lb" id="lb"><button class="x" aria-label="Zatvori"><svg><use href="#i-x"/></svg></button><button class="pv" aria-label="Prethodna"><svg style="transform:rotate(180deg)"><use href="#i-arrow"/></svg></button><img alt=""><button class="nx" aria-label="Sledeća"><svg><use href="#i-arrow"/></svg></button></div>
+<div class="modal" id="modal"><div class="box"><button class="x" aria-label="Zatvori"><svg><use href="#i-x"/></svg></button><div id="mbody"></div></div></div>
+
+<script>
+(()=>{
+const $=(s,c=document)=>c.querySelector(s), $$=(s,c=document)=>[...c.querySelectorAll(s)];
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+$('#yr').textContent=new Date().getFullYear();
+
+/* ---------- SNOW ---------- */
+function Snow(cv,opt){
+  const o=Object.assign({count:60,colors:['#ffffff'],min:1.2,max:4.5,speed:.6},opt);
+  const ctx=cv.getContext('2d');let W=0,H=0,fl=[],run=false,raf,vis=true;
+  const dpr=Math.min(devicePixelRatio||1,2);
+  function size(){const r=cv.getBoundingClientRect();W=r.width;H=r.height;cv.width=W*dpr;cv.height=H*dpr;ctx.setTransform(dpr,0,0,dpr,0,0)}
+  function mk(top){const r=o.min+Math.random()*(o.max-o.min);return{x:Math.random()*W,y:top?-10:Math.random()*H,r,vy:(.3+r*.18)*o.speed,ph:Math.random()*6.28,sw:.3+Math.random()*.8,rot:Math.random()*6.28,vr:(Math.random()-.5)*.02,c:o.colors[Math.random()*o.colors.length|0],a:.45+Math.random()*.5,crys:r>3.2}}
+  function crystal(f){ctx.save();ctx.translate(f.x,f.y);ctx.rotate(f.rot);ctx.strokeStyle=f.c;ctx.globalAlpha=f.a;ctx.lineWidth=Math.max(1,f.r*.22);ctx.lineCap='round';ctx.beginPath();
+    const L=f.r*1.9;for(let i=0;i<6;i++){ctx.moveTo(0,0);ctx.lineTo(0,-L);ctx.moveTo(0,-L*.55);ctx.lineTo(-L*.28,-L*.8);ctx.moveTo(0,-L*.55);ctx.lineTo(L*.28,-L*.8);ctx.rotate(Math.PI/3)}ctx.stroke();ctx.restore()}
+  function draw(){ctx.clearRect(0,0,W,H);
+    for(const f of fl){f.y+=f.vy;f.ph+=.012;f.x+=Math.sin(f.ph)*f.sw*.5;f.rot+=f.vr;
+      if(f.y>H+12){Object.assign(f,mk(true))}
+      if(f.crys)crystal(f);else{ctx.globalAlpha=f.a;ctx.fillStyle=f.c;ctx.beginPath();ctx.arc(f.x,f.y,f.r*.75,0,6.28);ctx.fill()}}
+    ctx.globalAlpha=1;raf=requestAnimationFrame(draw)}
+  function start(){if(run||reduce)return;run=true;draw()}function stop(){run=false;cancelAnimationFrame(raf)}
+  size();const n=W<700?Math.round(o.count*.65):o.count;for(let i=0;i<n;i++)fl.push(mk(false));
+  new ResizeObserver(()=>{const w=W;size();if(Math.abs(w-W)>40){fl.forEach(f=>f.x=Math.random()*W)}}).observe(cv);
+  new IntersectionObserver(e=>{vis=e[0].isIntersecting;vis?start():stop()}).observe(cv);
+  return{start,stop}
+}
+const heroSnow=Snow($('#snowHero'),{count:70,colors:['#1673D9','#5BB2FF','#9ACBFF','#0B1B5E'],min:1.4,max:5.5,speed:.7});
+Snow($('#snowStats'),{count:50,colors:['#fff','#9ACBFF'],max:4});
+Snow($('#snowFoot'),{count:80,colors:['#fff','#9ACBFF','#5BB2FF'],max:5.5,speed:.8});
+Snow($('#snowMenu'),{count:50,colors:['#fff','#9ACBFF'],max:4.5});
+$$('.snow-p').forEach(c=>Snow(c,{count:34,colors:['#1673D9','#5BB2FF','#9ACBFF'],min:1.4,max:5}));
+$$('.snow-s').forEach(c=>Snow(c,{count:46,colors:['#fff','#9ACBFF'],max:4}));
+
+/* ---------- split letters ---------- */
+$$('[data-split]').forEach((el,k)=>{const t=el.textContent;el.textContent='';[...t].forEach((ch,i)=>{const s=document.createElement('span');s.className='ch';s.textContent=ch===' '?' ':ch;s.style.animationDelay=(0.35+k*.35+i*.045)+'s';el.appendChild(s)})});
+
+/* ---------- marquee duplicate ---------- */
+$$('[data-mq]').forEach(t=>{t.innerHTML=t.innerHTML.repeat(4)});
+
+/* ---------- burst ---------- */
+function burst(x,y,n=16){if(reduce)return;const g=['❄','❅','❆','•'];const cols=['#1673D9','#5BB2FF','#E3262E','#F6A623','#0B1B5E'];
+  for(let i=0;i<n;i++){const s=document.createElement('span');s.className='burst';s.textContent=g[Math.random()*g.length|0];s.style.left=x+'px';s.style.top=y+'px';s.style.color=cols[Math.random()*cols.length|0];s.style.fontSize=(12+Math.random()*18)+'px';document.body.appendChild(s);
+    const a=Math.random()*6.28,d=60+Math.random()*120;s.animate([{transform:'translate(-50%,-50%) scale(.3)',opacity:1},{transform:`translate(calc(-50% + ${Math.cos(a)*d}px),calc(-50% + ${Math.sin(a)*d+40}px)) rotate(${Math.random()*360}deg) scale(1)`,opacity:0}],{duration:900+Math.random()*600,easing:'cubic-bezier(.2,.8,.2,1)'}).onfinish=()=>s.remove()}}
+function wiggle(el,e){el.classList.remove('wiggle');void el.offsetWidth;el.classList.add('wiggle');const r=el.getBoundingClientRect();burst(e&&e.clientX?e.clientX:r.left+r.width/2,e&&e.clientY?e.clientY:r.top+r.height/2,22);const tp=$('.tap',el);if(tp)tp.textContent=['Brrr! ❄','Zdravo!','Pozovite nas!','Hladno? 😄'][Math.random()*4|0]}
+$('#mascot').addEventListener('click',e=>wiggle($('#mascot'),e));
+$('#fmascot').addEventListener('click',e=>{burst(e.clientX,e.clientY,22);e.currentTarget.animate([{transform:'rotate(0)'},{transform:'rotate(-14deg) scale(1.1)'},{transform:'rotate(10deg) scale(1.1)'},{transform:'rotate(0)'}],{duration:700})});
+
+/* ---------- mascot parallax (desktop) ---------- */
+if(matchMedia('(pointer:fine)').matches&&!reduce){const m=$('#mascot img'),h=$('#hero');h.addEventListener('mousemove',e=>{const r=h.getBoundingClientRect();const x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;m.style.translate=`${x*24}px ${y*18}px`;$$('.hw').forEach((w,i)=>w.style.translate=`${x*(i?-14:14)}px 0`)})}
+
+/* ---------- header ---------- */
+const hdr=$('#hdr');const onS=()=>hdr.classList.toggle('solid',scrollY>20);addEventListener('scroll',onS,{passive:true});onS();
+
+/* ---------- menu ---------- */
+const mm=$('#mmenu');const openM=()=>{mm.classList.add('open');mm.setAttribute('aria-hidden','false');document.body.style.overflow='hidden'};const closeM=()=>{mm.classList.remove('open');mm.setAttribute('aria-hidden','true');document.body.style.overflow=''};
+$('#burger').onclick=openM;$('#mclose').onclick=closeM;
+
+/* ---------- reveal & counters ---------- */
+let io;function reveal(){io&&io.disconnect();io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);$$('[data-count]',e.target).forEach(count)}}),{threshold:.12,rootMargin:'0px 0px -6% 0px'});$$('.page.on .rv, .foot .rv').forEach(el=>{el.classList.remove('in');io.observe(el)})}
+function count(el){if(el.dataset.done)return;el.dataset.done=1;const to=+el.dataset.count,d=1800,t0=performance.now();const f=t=>{const p=Math.min(1,(t-t0)/d),v=Math.round(to*(1-Math.pow(1-p,4)));el.textContent=v.toLocaleString('sr-RS');if(p<1)requestAnimationFrame(f)};requestAnimationFrame(f)}
+
+/* ---------- reviews ---------- */
+const LIM=110;$$('#revs p[data-full]').forEach(p=>{const t=p.dataset.full;if(t.length>LIM){p.innerHTML=t.slice(0,LIM).replace(/\s+\S*$/,'')+'… <button class="more">Pročitaj više</button>'}else p.textContent=t});
+$('#revs').addEventListener('click',e=>{const b=e.target.closest('.more');if(!b)return;const card=b.closest('.card');$('#mbody').innerHTML=`<div class="rev" style="isolation:auto"><div class="q" style="font-family:var(--display);font-size:4rem;line-height:.6;color:var(--red);height:26px">“</div><p style="font-size:1.08rem;margin:10px 0 16px">${card.querySelector('p').dataset.full}</p><div class="who" style="display:flex;gap:12px;align-items:center">${card.querySelector('.who').innerHTML}</div></div>`;$('#modal').classList.add('open')});
+$('#modal').addEventListener('click',e=>{if(e.target.id==='modal'||e.target.closest('.x'))$('#modal').classList.remove('open')});
+
+/* ---------- gallery ---------- */
+const gal=$('#gal');$('#filters').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;$$('#filters button').forEach(x=>x.classList.toggle('on',x===b));const f=b.dataset.f;$$('a',gal).forEach(a=>{const show=f==='all'||a.dataset.c===f;a.classList.toggle('hide',!show);if(show)a.animate([{opacity:0,transform:'scale(.92)'},{opacity:1,transform:'none'}],{duration:400,easing:'ease-out'})})});
+const lb=$('#lb'),lbi=$('img',lb);let cur=0;const vis=()=>$$('a:not(.hide)',gal);
+gal.addEventListener('click',e=>{const a=e.target.closest('a');if(!a)return;e.preventDefault();cur=vis().indexOf(a);show()});
+function show(){const v=vis();cur=(cur+v.length)%v.length;lbi.src=v[cur].getAttribute('href');lb.classList.add('open')}
+lb.addEventListener('click',e=>{if(e.target.closest('.nx')){cur++;show()}else if(e.target.closest('.pv')){cur--;show()}else if(e.target===lb||e.target.closest('.x'))lb.classList.remove('open')});
+addEventListener('keydown',e=>{if(e.key==='Escape'){lb.classList.remove('open');$('#modal').classList.remove('open');closeM()}if(lb.classList.contains('open')){if(e.key==='ArrowRight'){cur++;show()}if(e.key==='ArrowLeft'){cur--;show()}}});
+let tx=0;lb.addEventListener('touchstart',e=>tx=e.touches[0].clientX,{passive:true});lb.addEventListener('touchend',e=>{const d=e.changedTouches[0].clientX-tx;if(Math.abs(d)>50){cur+=d<0?1:-1;show()}});
+
+/* ---------- form (FormSubmit AJAX) ---------- */
+$('#cform').addEventListener('submit',async e=>{e.preventDefault();const f=e.target,m=$('#fmsg'),b=$('button[type=submit]',f);b.disabled=true;b.style.opacity=.7;m.className='fmsg';
+  try{const r=await fetch('https://formsubmit.co/ajax/snesko52@gmail.com',{method:'POST',headers:{'Accept':'application/json'},body:new FormData(f)});const j=await r.json().catch(()=>({}));if(r.ok&&String(j.success)!=='false'){m.className='fmsg ok';m.textContent='Hvala! Vaša poruka je poslata. Javićemo vam se uskoro.';f.reset();const r2=b.getBoundingClientRect();burst(r2.left+r2.width/2,r2.top,26)}else throw 0}
+  catch(_){m.className='fmsg err';m.innerHTML='Poruka nije poslata. Pozovite nas na <a href="tel:+38163626525" style="text-decoration:underline">063 626 525</a>.'}
+  b.disabled=false;b.style.opacity=1});
+
+/* ---------- router + transition ---------- */
+const names={'pocetna':'Početna','usluge':'Usluge','o-nama':'O nama','saveti':'Saveti','kontakt':'Kontakt','uslovi':'Uslovi korišćenja','privatnost':'Politika privatnosti'};
+const veil=$('#veil');let busy=false,first=true,pendingTo=null;
+function pageFromHash(){const h=(location.hash||'#/').replace(/^#\/?/,'').split('?')[0];return names[h]?h:'pocetna'}
+function render(p){$$('.page').forEach(x=>x.classList.toggle('on',x.dataset.page===p));$$('[data-p]').forEach(a=>a.classList.toggle('active',a.dataset.p===p));document.title=(p==='pocetna'?'Sneško Frigo Servis | Klima uređaji, toplotne pumpe, rashladne komore – Užice':names[p]+' | Sneško Frigo Servis');
+  const to=pendingTo;pendingTo=null;if(to&&document.getElementById(to)){requestAnimationFrame(()=>{const y=document.getElementById(to).getBoundingClientRect().top+scrollY-90;scrollTo({top:y,behavior:'instant'})})}else scrollTo({top:0,behavior:'instant'});reveal()}
+function go(){const p=pageFromHash();if(first){first=false;render(p);setTimeout(()=>{veil.classList.remove('first');veil.classList.add('out');setTimeout(()=>veil.classList.remove('out'),700)},650);return}
+  if(busy)return;busy=true;$('#vt').textContent=names[p];veil.classList.remove('out');veil.classList.add('in');
+  setTimeout(()=>{closeM();render(p);veil.classList.remove('in');veil.classList.add('out');setTimeout(()=>{veil.classList.remove('out');busy=false},620)},720)}
+document.addEventListener('click',e=>{const a=e.target.closest('a[data-link]');if(!a)return;const href=a.getAttribute('href');pendingTo=a.dataset.to||null;
+  e.preventDefault();
+  if(!(href===location.hash||(href==='#/'&&(!location.hash||location.hash==='#/')))){location.hash=href.slice(1);return}
+  {closeM();if(pendingTo){const el=document.getElementById(pendingTo);pendingTo=null;if(el)scrollTo({top:el.getBoundingClientRect().top+scrollY-90,behavior:'smooth'})}else scrollTo({top:0,behavior:'smooth'})}});
+addEventListener('hashchange',go);go();
+})();
+</script>
+</body>
+</html>
